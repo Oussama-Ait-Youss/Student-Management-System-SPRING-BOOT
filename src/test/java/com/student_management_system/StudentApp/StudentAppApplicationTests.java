@@ -1,10 +1,10 @@
-package com.Student_Manager_System.student_manager_system;
+package com.student_management_system.StudentApp;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class StudentManagerSystemApplicationTests {
+class StudentAppApplicationTests {
 
 	@Test
 	void contextLoads() {

@@ -1,13 +1,13 @@
-package com.Student_Manager_System.student_manager_system;
+package com.student_management_system.StudentApp;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class StudentManagerSystemApplication {
+public class StudentAppApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(StudentManagerSystemApplication.class, args);
+		SpringApplication.run(StudentAppApplication.class, args);
 	}
 
 }
