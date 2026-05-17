@@ -19,6 +19,7 @@ public class Student {
 
 
 
+    public Student() {}
     public Student(String FirstName,String LastName,String email){
         this.FirstName = FirstName;
         this.LastName = LastName;
